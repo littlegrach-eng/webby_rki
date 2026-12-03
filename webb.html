@@ -1,0 +1,91 @@
+<p>В комнате очень просторно, это ощущение усиливают высокий потолок и небольшое количество мебели. Рядом с балконом стоит простой деревянный стул, на котором лежит школьная форма девочки и висит красный пионерский галстук. На переднем плане картины изображён круглый стол, накрытый синей скатертью в белую полоску. На нём стоят тарелка с завтраком и большой кувшин с цветным <span class="vocab">орнаментом<span class="tooltip">ornament, pattern</span></span>. Между балконом и окном висит декоративная тарелка, на ней изображены две птицы, смотрящие друг на друга. Над тарелкой висит кашпо, украшенное синим узором, как у кувшина на столе. В кашпо посажено растение, оно настолько большое, что тянется вдоль всей балконной стены.</p>
+                <p>Картина выполнена в тёплых тонах. Стены комнаты жёлтого цвета, постельное бельё написано в нежно-розовых тонах, цвет листьев у растения <span class="vocab">варьируется<span class="tooltip">varies</span></span> от жёлто-зеленого до <span class="vocab">изумрудного<span class="tooltip">emerald</span></span>.</p>
+                <p>В целом после просмотра картины остаётся хорошее впечатление. И у многих она, наверное, вызывает счастливые воспоминания о детстве.</p>
+            </div>
+            <ul class="questions">
+                <li>– Какие <span class="vocab">смысловые<span class="tooltip">semantic, meaningful</span></span> части можно выделить в тексте? Дайте им название.</li>
+            </ul>
+        </div>
+
+        <div class="exercise">
+            <span class="exercise-title">Задание 6.</span>
+            <p>Опишите одну из картин в жанре интерьера. Образец описания – текст 5.</p>
+        </div>
+
+    </main>
+
+    <aside class="sidebar">
+        <h2>Словарь (B1-B2)</h2>
+        <ul class="dictionary-list">
+            <li><span class="dict-ru">изображают</span> <span class="dict-en">depict, portray</span></li>
+            <li><span class="dict-ru">утварью</span> <span class="dict-en">utensils</span></li>
+            <li><span class="dict-ru">разг. (разговорное)</span> <span class="dict-en">colloquial</span></li>
+            <li><span class="dict-ru">повседневный</span> <span class="dict-en">everyday, daily</span></li>
+            <li><span class="dict-ru">быт</span> <span class="dict-en">everyday life</span></li>
+            <li><span class="dict-ru">жилище</span> <span class="dict-en">dwelling, home</span></li>
+            <li><span class="dict-ru">обихода</span> <span class="dict-en">everyday use</span></li>
+            <li><span class="dict-ru">вспомогательную</span> <span class="dict-en">auxiliary, secondary</span></li>
+            <li><span class="dict-ru">сюжетных</span> <span class="dict-en">plot, narrative</span></li>
+            <li><span class="dict-ru">самостоятельное</span> <span class="dict-en">independent</span></li>
+            <li><span class="dict-ru">документализмом</span> <span class="dict-en">documentary style</span></li>
+            <li><span class="dict-ru">подробностям</span> <span class="dict-en">details</span></li>
+            <li><span class="dict-ru">иносказательным</span> <span class="dict-en">allegorical, figurative</span></li>
+            <li><span class="dict-ru">расцвета</span> <span class="dict-en">flourishing, heyday</span></li>
+            <li><span class="dict-ru">лирическим</span> <span class="dict-en">lyrical</span></li>
+            <li><span class="dict-ru">домысливать</span> <span class="dict-en">imagine, fill in the gaps</span></li>
+            <li><span class="dict-ru">обстановки</span> <span class="dict-en">setting, surroundings</span></li>
+            <li><span class="dict-ru">проявились</span> <span class="dict-en">manifested, showed up</span></li>
+            <li><span class="dict-ru">противоречивый</span> <span class="dict-en">contradictory</span></li>
+            <li><span class="dict-ru">зародился</span> <span class="dict-en">originated</span></li>
+            <li><span class="dict-ru">достиг</span> <span class="dict-en">achieved</span></li>
+            <li><span class="dict-ru">громоздкий</span> <span class="dict-en">bulky, cumbersome</span></li>
+            <li><span class="dict-ru">неуклюжий</span> <span class="dict-en">clumsy</span></li>
+            <li><span class="dict-ru">изящный</span> <span class="dict-en">elegant</span></li>
+            <li><span class="dict-ru">пропорциональный</span> <span class="dict-en">proportional</span></li>
+            <li><span class="dict-ru">прищурены</span> <span class="dict-en">squinted</span></li>
+            <li><span class="dict-ru">настежь</span> <span class="dict-en">wide open</span></li>
+            <li><span class="dict-ru">орнаментом</span> <span class="dict-en">ornament, pattern</span></li>
+            <li><span class="dict-ru">варьируется</span> <span class="dict-en">varies</span></li>
+            <li><span class="dict-ru">изумрудного</span> <span class="dict-en">emerald</span></li>
+            <li><span class="dict-ru">смысловые</span> <span class="dict-en">semantic, meaningful</span></li>
+        </ul>
+    </aside>
+</div>
+
+<script>
+    // Закрываем все открытые подсказки при клике в любом месте документа
+    document.addEventListener('click', function(event) {
+        if (!event.target.closest('.vocab')) {
+            document.querySelectorAll('.vocab.active').forEach(function(vocab) {
+                vocab.classList.remove('active');
+            });
+        }
+    });
+
+    // Функция для переключения подсказки
+    function toggleTooltip(element) {
+        // Предотвращаем закрытие сразу после открытия
+        event.stopPropagation(); 
+        
+        // Закрываем другие открытые подсказки
+        document.querySelectorAll('.vocab.active').forEach(function(vocab) {
+            if (vocab !== element) {
+                vocab.classList.remove('active');
+            }
+        });
+        
+        // Переключаем текущую
+        element.classList.toggle('active');
+    }
+
+    // Добавляем обработчик клика ко всем словам
+    document.querySelectorAll('.vocab').forEach(function(vocab) {
+        vocab.addEventListener('click', function(e) {
+            e.stopPropagation();
+            toggleTooltip(this);
+        });
+    });
+</script>
+
+</body>
+</html>
